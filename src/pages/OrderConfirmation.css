@@ -1,0 +1,7 @@
+.place-order{margin-top:12px}
+.place-order:disabled{background:#aeb8ac;cursor:not-allowed;transform:none}
+.confirmation-section{text-align:center;padding-top:28px}
+.confirmation-section .page-heading{margin-top:13px}
+.confirmation-mark{width:62px;height:62px;margin:auto;display:grid;place-items:center;border-radius:50%;background:#e5f1df;color:#46794a}
+.confirmation-card{max-width:620px;margin:24px auto 0;padding:20px;text-align:left;background:#fff;border:1px solid #edf0ea;border-radius:11px}
+.confirmation-card .delivery-details{margin-bottom:5px}
